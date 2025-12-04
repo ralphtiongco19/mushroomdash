@@ -11,7 +11,9 @@
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
-    "assetBundlePatterns": ["**/*"],
+    "assetBundlePatterns": [
+      "**/*"
+    ],
     "ios": {
       "supportsTablet": true
     },
@@ -26,14 +28,14 @@
     },
     "extra": {
       "eas": {
-        "projectId": ""
+        "projectId": "a6dd5156-a5d4-44c6-9afb-d63d1f7ebee3"
       }
     },
     "runtimeVersion": {
       "policy": "sdkVersion"
     },
     "updates": {
-      "url": ""
+      "url": "https://u.expo.dev/a6dd5156-a5d4-44c6-9afb-d63d1f7ebee3"
     }
   }
 }
